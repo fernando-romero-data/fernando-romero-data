@@ -83,4 +83,4 @@ Currently focused on:
 # 🌎 Connect
 
 * LinkedIn:
-  https://linkedin.com/in/fernando-romero-analytics
+  https://www.linkedin.com/in/fernando-romero-data/
